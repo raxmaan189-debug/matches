@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>ZABUUxFUTBALL — Football Highlights & Match Uploads</title>
+<meta name="description" content="Welcome to ZABUUxFUTBALL — football highlights, match uploads, and YouTube content."/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a href="#home" class="brand">⚽ ZABUU<span>x</span>FUTBALL</a>
+    <nav>
+      <a href="#home" class="nav-link active" data-page="home">Home</a>
+      <a href="#matches" class="nav-link" data-page="matches">Matches</a>
+      <a href="#faq" class="nav-link" data-page="faq">FAQ</a>
+      <a href="#contact" class="nav-link" data-page="contact">Contact</a>
+    </nav>
+    <a href="https://youtube.com/@zabuuxfutbal?sub_confirmation=1" target="_blank" class="btn btn-primary btn-sm">Subscribe</a>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- HOME -->
+  <section id="page-home" class="page active">
+    <div class="hero">
+      <span class="badge">⚽ Official Channel</span>
+      <h1>Welcome to <span class="text-gradient">ZABUUxFUTBALL</span></h1>
+      <p class="lead">Match highlights, analysis, and the best moments from world football. Subscribe and never miss a goal.</p>
+      <div class="hero-actions">
+        <a href="https://youtube.com/@zabuuxfutbal?sub_confirmation=1" target="_blank" class="btn btn-primary">▶ Subscribe on YouTube</a>
+        <a href="#matches" class="btn btn-ghost" data-page="matches">View Matches →</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><h3>HD</h3><p>Quality Highlights</p></div>
+        <div class="stat"><h3>24/7</h3><p>Football Content</p></div>
+        <div class="stat"><h3>⚡</h3><p>Fast Uploads</p></div>
+      </div>
+    </div>
+
+    <h2 class="section-title">Featured Matches</h2>
+    <div id="featured-matches" class="match-grid"></div>
+  </section>
+
+  <!-- MATCHES -->
+  <section id="page-matches" class="page">
+    <h1>Football <span class="text-gradient">Matches</span></h1>
+    <p class="lead">View match highlights and links.</p>
+
+    <h2 class="section-title">All Matches</h2>
+    <div id="all-matches" class="match-grid"></div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="page-faq" class="page">
+    <h1>Frequently Asked <span class="text-gradient">Questions</span></h1>
+    <div class="faq">
+      <details open><summary>What is ZABUUxFUTBALL?</summary><p>A football channel sharing match highlights, analysis, and best moments from leagues worldwide.</p></details>
+      <details><summary>How do I subscribe?</summary><p>Click the Subscribe button — it opens our YouTube channel where you can hit subscribe.</p></details>
+      <details><summary>How often do you upload?</summary><p>New content goes up regularly after major matches and tournaments.</p></details>
+      <details><summary>Can I request a match?</summary><p>Yes! Reach out via the Contact page with your request.</p></details>
+      <details><summary>Is the content free?</summary><p>100% free on YouTube. Just subscribe and enjoy.</p></details>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="page-contact" class="page">
+    <h1>Get in <span class="text-gradient">Touch</span></h1>
+    <p class="lead">Questions, requests, or collaborations — drop a message.</p>
+    <div class="card form-card">
+      <form id="contact-form">
+        <label>Your Name<input type="text" id="c-name" required/></label>
+        <label>Your Email<input type="email" id="c-email" required/></label>
+        <label>Message<textarea id="c-msg" rows="5" required></textarea></label>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </div>
+    <div class="contact-links">
+      <a href="https://youtube.com/@zabuuxfutbal" target="_blank" class="btn btn-ghost">▶ YouTube Channel</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© <span id="year"></span> ZABUUxFUTBALL — All rights reserved.</p>
+    <a href="https://youtube.com/@zabuuxfutbal" target="_blank">youtube.com/@zabuuxfutbal</a>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
